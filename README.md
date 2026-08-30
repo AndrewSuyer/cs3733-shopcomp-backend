@@ -1,5 +1,8 @@
 # ShopComp Backend
 
+> [!NOTE]
+> This repository is an archive for read-only purposes. The original repository that my team did work on can be found [here](https://github.com/Software-Engineering-Kappa/shopcomp-backend).
+
 ## How to Use CDK to Make Lambda Functions
 
 1. **Create the Lambda folder**  
